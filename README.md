@@ -32,7 +32,7 @@ The whole program is in one file and runs from start to finish with no input.
 
 **Jupyter Notebook / JupyterLab / Google Colab**
 
-1. Open the notebook.
+1. Open the notebook, GroupProject_AM_NH_BW.ipynb
 2. Run the code cell (in Colab: **Runtime → Run all**).
 
 ```
